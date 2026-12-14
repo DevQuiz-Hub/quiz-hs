@@ -1,4 +1,4 @@
-const DATA_FILE = "IS_questions.json";
+const DATA_FILE = "hhss_questions.json";
 
 let settings = {
   show_progress: true,
