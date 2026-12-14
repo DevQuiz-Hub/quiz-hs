@@ -1,0 +1,551 @@
+{
+  "settings": {
+    "show_explanation": true,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "show_progress": true
+  },
+  "questions": [
+
+{
+"id": "ut1_q1",
+"type": "single_choice",
+"question": "De las siguientes afirmaciones, señala cuál es la correcta:",
+"options": [
+"Las habilidades sociales son un conjunto de conductas que facilitan las relaciones sociales.",
+"Las habilidades sociales son un conjunto de situaciones que facilitan las relaciones sociales.",
+"Las habilidades sociales son un conjunto de actitudes que facilitan las relaciones sociales."
+],
+"correct_answer": "Las habilidades sociales son un conjunto de conductas que facilitan las relaciones sociales.",
+"explanation": "El temario define las habilidades sociales como un conjunto de conductas —no de situaciones ni de actitudes— que facilitan las relaciones sociales y se aprenden e interiorizan a lo largo de la vida.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 1,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "ut1_q2",
+"type": "single_choice",
+"question": "Las habilidades sociales (señala la respuesta correcta):",
+"options": [
+"Son innatas y universales.",
+"Se aprenden e interiorizan a lo largo de la vida.",
+"a) y b) son correctas."
+],
+"correct_answer": "Se aprenden e interiorizan a lo largo de la vida.",
+"explanation": "Según el temario, las habilidades sociales no son innatas ni universales; se aprenden e interiorizan a lo largo de la vida mediante el desarrollo y estrategias de aprendizaje, adaptándose al entorno y a la cultura.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 2,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "ut1_q3",
+"type": "single_choice",
+"question": "La capacidad que tiene un sujeto para adecuar su comportamiento social a una situación determinada es:",
+"options": [
+"Comportamiento adaptativo.",
+"Comportamiento interpersonal.",
+"Competencia social."
+],
+"correct_answer": "Competencia social.",
+"explanation": "El documento define la competencia social como un término con sentido evaluativo que hace referencia a la capacidad de una persona para adecuar su comportamiento social a una situación determinada.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 3,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q4",
+"type": "single_choice",
+"question": "La asertividad es:",
+"options": [
+"Una conducta interpersonal que implica la expresión directa de los propios sentimientos y la defensa de los derechos personales sin negar los derechos ajenos, desde el respeto a uno mismo y a los demás.",
+"Una conducta que vulnera los derechos propios, que se modifican para adaptarse a los intereses y objetivos de los demás, con el fin de contentarlos.",
+"Una conducta que defiende los derechos y deseos personales por encima de todo, atropellando y transgrediendo los derechos e intereses de los demás."
+],
+"correct_answer": "Una conducta interpersonal que implica la expresión directa de los propios sentimientos y la defensa de los derechos personales sin negar los derechos ajenos, desde el respeto a uno mismo y a los demás.",
+"explanation": "Esta es la definición de asertividad recogida en el temario. La segunda opción corresponde a la conducta pasiva o inhibida y la tercera a la conducta agresiva.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 4,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "ut1_q5",
+"type": "single_choice",
+"question": "El conjunto de conocimientos, percepciones y actitudes que una persona tiene de si misma, hace referencia a (señala la respuesta correcta):",
+"options": [
+"Autopercepción.",
+"Autoestima.",
+"Autoconcepto."
+],
+"correct_answer": "Autoconcepto.",
+"explanation": "El autoconcepto es el conjunto de conocimientos, percepciones y actitudes que una persona tiene de sí misma, mientras que la autoestima es la valoración, positiva o negativa, que realizamos sobre nuestro propio autoconcepto.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 5,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q6",
+"type": "single_choice",
+"question": "En la comunicación presencial, el proceso emisión-recepción engloba (señala la respuesta correcta):",
+"options": [
+"La comunicación verbal.",
+"La comunicación no verbal.",
+"Ambas respuestas son correctas."
+],
+"correct_answer": "Ambas respuestas son correctas.",
+"explanation": "El temario indica que en la comunicación presencial el proceso de emisión-recepción engloba de forma simultánea tanto la comunicación verbal como la comunicación no verbal.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 6,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q7",
+"type": "single_choice",
+"question": "Cuando una persona desvía la mirada habitualmente se asocia a (señala la respuesta correcta):",
+"options": [
+"Seguridad.",
+"Nerviosismo y falta de confianza.",
+"Desinterés."
+],
+"correct_answer": "Nerviosismo y falta de confianza.",
+"explanation": "En el apartado sobre la mirada se señala que desviar la mirada muestra nerviosismo o falta de confianza, mientras que las miradas fijas y de duración excesiva muestran agresividad.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 7,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "ut1_q8",
+"type": "single_choice",
+"question": "Las funciones de los elementos no verbales pueden (señala la respuesta correcta):",
+"options": [
+"Reemplazar a las palabras.",
+"Contradecir el mensaje verbal.",
+"a) y b) son correctas."
+],
+"correct_answer": "a) y b) son correctas.",
+"explanation": "Entre las funciones de los elementos no verbales recogidas en el temario figuran tanto reemplazar a las palabras como contradecir el mensaje verbal (en cuyo caso prevalece el mensaje no verbal).",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 8,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q9",
+"type": "single_choice",
+"question": "Cuando la expresión facial no varía y muestra poca o ninguna expresión en el rostro, ¿a qué estilo de expresión nos referimos?:",
+"options": [
+"Expresión hermética.",
+"Expresión reveladora.",
+"Expresión sofisticada."
+],
+"correct_answer": "Expresión hermética.",
+"explanation": "Dentro de los estilos de expresiones faciales, el estilo hermético se caracteriza porque la expresión facial no varía y muestra poca o ninguna expresión en el rostro.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 9,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "ut1_q10",
+"type": "single_choice",
+"question": "¿Qué parte es la más visible, en el proceso de interacción comunicativa, después de la cara?",
+"options": [
+"Los hombros.",
+"Las piernas.",
+"Las manos."
+],
+"correct_answer": "Las manos.",
+"explanation": "El documento establece explícitamente que las manos son la parte más visible del cuerpo después de la cara.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 10,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q11",
+"type": "single_choice",
+"question": "La conversación (señala la respuesta correcta):",
+"options": [
+"No soluciona problemas.",
+"No transmite información.",
+"Mantiene las relaciones sociales."
+],
+"correct_answer": "Mantiene las relaciones sociales.",
+"explanation": "El temario describe la conversación como una mezcla de solución de problemas, transmisión de información y mantenimiento de las relaciones sociales.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 11,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q12",
+"type": "single_choice",
+"question": "La retroalimentación (señala la respuesta correcta):",
+"options": [
+"Es un elemento bloqueador de la comunicación.",
+"Es bidireccional.",
+"Es lineal."
+],
+"correct_answer": "Es bidireccional.",
+"explanation": "La retroalimentación o feedback supone un fenómeno bidireccional ilimitado en el que el receptor y el emisor alternan sus papeles constantemente.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 12,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "ut1_q13",
+"type": "single_choice",
+"question": "Señala, de entre las que proponemos, qué conducta dificulta la escucha activa:",
+"options": [
+"Parafrasear.",
+"Lectura del pensamiento.",
+"Demostrar empatía."
+],
+"correct_answer": "Lectura del pensamiento.",
+"explanation": "La lectura del pensamiento —adivinar qué piensa el emisor o hacer suposiciones sobre lo que piensa de uno— es uno de los errores habituales que dificultan la escucha activa, mientras que parafrasear y demostrar empatía la facilitan.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 13,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "ut1_q14",
+"type": "single_choice",
+"question": "De las siguientes afirmaciones, señala la que no se corresponde con escucha activa:",
+"options": [
+"La escucha activa es una habilidad social.",
+"La escucha activa es oír bien.",
+"La escucha activa garantiza el proceso de retroalimentación o feedback en la comunicación."
+],
+"correct_answer": "La escucha activa es oír bien.",
+"explanation": "El temario distingue entre oír y saber escuchar: la escucha activa es una habilidad social que requiere disposición empática para comprender al interlocutor y garantiza la retroalimentación o feedback.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 14,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "ut1_q15",
+"type": "single_choice",
+"question": "Las barreras de comunicación pueden ser (señala la correcta):",
+"options": [
+"Semánticas.",
+"Socioculturales.",
+"Ambas son correctas."
+],
+"correct_answer": "Ambas son correctas.",
+"explanation": "El documento contempla tanto las barreras semánticas (malentendidos por desconocimiento o uso erróneo del significado de las palabras) como las socioculturales (procedencia étnica, religión, nivel socioeconómico, costumbres, etc.).",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 15,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q16",
+"type": "single_choice",
+"question": "Durante el desarrollo de nuestro trabajo como TSEI intentaremos, en todo momento… (señala la respuesta correcta):",
+"options": [
+"No aceptaremos las crítica, las familias de los niños tienden a quejarse por todo dada la inseguridad que les genera la separación de sus bebés.",
+"Aplicar conductas de escucha activa, retroalimentación y empatía.",
+"Tendremos mucho cuidado con los cumplidos y evitaremos que nos los hagan, son una estrategia de las familias de los niños para llevarnos a su terreno."
+],
+"correct_answer": "Aplicar conductas de escucha activa, retroalimentación y empatía.",
+"explanation": "El temario establece que en el desarrollo del trabajo profesional se debe intentar aplicar en todo momento conductas de escucha activa, retroalimentación y empatía, así como saber aceptar críticas y recibir o hacer cumplidos.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 16,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "ut1_q17",
+"type": "single_choice",
+"question": "La inteligencia emocional es una forma de interactuar con el entorno que tiene muy en cuenta… (señala la respuesta correcta):",
+"options": [
+"La habilidad para saber utilizar la conducta agresiva o sumisa en función del momento.",
+"La capacidad para provocar, intencionadamente, las emociones que queramos en otras personas.",
+"Los sentimientos, habilidades sociales, autocontrol, autoconcepto y la empatía."
+],
+"correct_answer": "Los sentimientos, habilidades sociales, autocontrol, autoconcepto y la empatía.",
+"explanation": "El temario señala que la inteligencia emocional es una forma de interactuar con el entorno que tiene muy en cuenta los sentimientos y engloba las habilidades sociales, el autocontrol, la autoconciencia y la empatía.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 17,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q18",
+"type": "single_choice",
+"question": "Señala la respuesta correcta. Las habilidades sociales…",
+"options": [
+"Se aprenden e interiorizan a lo largo de la vida.",
+"Son innatas y universales.",
+"Las otras dos respuestas son correctas."
+],
+"correct_answer": "Se aprenden e interiorizan a lo largo de la vida.",
+"explanation": "El documento indica que las habilidades sociales se aprenden e interiorizan a lo largo de la vida, no siendo innatas ni universales.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 18,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "ut1_q19",
+"type": "single_choice",
+"question": "Señala, de entre las siguientes expresiones, cuál refleja actitudes del profesional de ayuda (señala la respuesta correcta):",
+"options": [
+"Respetar gustos, creencias, formas de ser, costumbres y hablar con otras personas sobre los usuarios para que puedan conocer su caso.",
+"Ser paciente y relacionarse con la familia en todos los ámbitos de las relaciones familiares.",
+"Ser paciente y empatizar, además de respetar gustos, creencias y formas de ser."
+],
+"correct_answer": "Ser paciente y empatizar, además de respetar gustos, creencias y formas de ser.",
+"explanation": "Entre las actitudes del profesional en la relación de ayuda figuran ser paciente, empatizar y respetar gustos, creencias, formas de ser y costumbres; en cambio, no se debe hablar de cuestiones privadas de los usuarios ante otras personas ni mezclarse en las relaciones familiares más allá de lo que requiera la actividad profesional.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 19,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q20",
+"type": "single_choice",
+"question": "Son mecanismos de adaptación (señala la respuesta correcta):",
+"options": [
+"Altruismo, anticipación y proyección.",
+"Altruismo, afiliación y sentido del humor.",
+"Altruismo, regresión y negación."
+],
+"correct_answer": "Altruismo, afiliación y sentido del humor.",
+"explanation": "El temario enumera como mecanismos de defensa de adaptación la afiliación, el altruismo, la supresión, el sentido del humor y la anticipación, mientras que proyección, regresión y negación son mecanismos de evitación.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 20,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "ut1_q21",
+"type": "single_choice",
+"question": "Son técnicas de entrenamiento en habilidades sociales",
+"options": [
+"Retroalimentación, modelado y ensayo conductual.",
+"Reforzamiento, modelado e instrucciones.",
+"Ambas son correctas."
+],
+"correct_answer": "Ambas son correctas.",
+"explanation": "El documento incluye entre las técnicas de entrenamiento en habilidades sociales y comunicación tanto las instrucciones y el modelado como el ensayo conductual, la retroalimentación, el moldeado y el reforzamiento.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 21,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q22",
+"type": "single_choice",
+"question": "Entendemos por conducta pasiva o inhibida… (señala la respuesta correcta):",
+"options": [
+"Conductas que vulneran los derechos propios, que se modifican para adaptarse a los intereses y objetivos de los demás.",
+"Conductas que defienden los derechos y deseos personales por encima de todo, atropellando y transgrediendo los derechos e intereses de los demás.",
+"Conductas que defienden los derechos e intereses personales, así como la capacidad de expresar lo que se cree, se siente y se quiere de forma apropiada, honesta y directa y respetando esos mismos derechos en los demás."
+],
+"correct_answer": "Conductas que vulneran los derechos propios, que se modifican para adaptarse a los intereses y objetivos de los demás.",
+"explanation": "Las conductas pasivas o inhibidas vulneran los derechos propios y se modifican para adaptarse a los intereses y objetivos de los demás con el fin de contentarlos y evitar enfrentamientos.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 22,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "ut1_q23",
+"type": "single_choice",
+"question": "En la comunicación no verbal… (señala la respuesta correcta):",
+"options": [
+"La interpretación del mensaje es más subjetiva.",
+"Se produce incluso antes que la comunicación verbal.",
+"Ambas respuesta son correctas."
+],
+"correct_answer": "Ambas respuesta son correctas.",
+"explanation": "El temario señala que en la comunicación no verbal la interpretación es más subjetiva que en la comunicación verbal y que los elementos no verbales aparecen ya antes incluso de iniciar el contacto verbal.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 23,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q24",
+"type": "single_choice",
+"question": "Las pupilas se dilatan y se contraen de forma inconsciente cuando… (señala la respuesta correcta):",
+"options": [
+"Se dilatan cuando observamos algo de nuestro interés.",
+"Se dilatan cuando algo nos genera rechazo.",
+"Sólo se dilatan o contraen como respuesta a la cantidad de luz."
+],
+"correct_answer": "Se dilatan cuando observamos algo de nuestro interés.",
+"explanation": "Según el apartado sobre dilatación pupilar, las pupilas no solo responden a la luz sino también de forma inconsciente a los sentimientos: se dilatan cuando observamos algo de nuestro interés y se contraen cuando algo nos genera rechazo.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 24,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "ut1_q25",
+"type": "single_choice",
+"question": "Son funciones de los elementos no verbales de la comunicación (señala la respuesta correcta):",
+"options": [
+"Reemplazar a las palabras, repetir lo que decimos y, en caso de contradicción con el mensaje verbal, prevalece este último.",
+"Reemplazar a las palabras, repetir lo que decimos y regular la interacción en la comunicación.",
+"Función exclusiva de comunicación mediante signo o señales."
+],
+"correct_answer": "Reemplazar a las palabras, repetir lo que decimos y regular la interacción en la comunicación.",
+"explanation": "Reemplazar a las palabras, repetir lo que decimos y regular la interacción son funciones de los elementos no verbales; en caso de contradicción entre el mensaje verbal y el no verbal, prevalece el mensaje no verbal.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 25,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "ut1_q26",
+"type": "single_choice",
+"question": "La sonrisa mitigadora se produce cuando (señala la respuesta correcta):",
+"options": [
+"Se produce la sonrisa y se desvía la vista para no encontrarse con la mirada del otro.",
+"Se produce como reconocimiento de que tiene que aceptar un acontecimiento desagradable.",
+"Se produce con el fin de limar asperezas cuando se emite un mensaje desagradable o una crítica, invitando al receptor a una mejor aceptación."
+],
+"correct_answer": "Se produce con el fin de limar asperezas cuando se emite un mensaje desagradable o una crítica, invitando al receptor a una mejor aceptación.",
+"explanation": "Según la clasificación de Ekman (1991) recogida en el texto, la sonrisa mitigadora se produce para limar asperezas al emitir un mensaje desagradable o una crítica, invitando a una mejor aceptación; desviar la vista corresponde a la sonrisa de turbación y aceptar un acontecimiento desagradable a la sonrisa de acatamiento.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 26,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q27",
+"type": "single_choice",
+"question": "Los emblemas son (señala la respuesta correcta):",
+"options": [
+"Son movimientos conocidos por todos los miembros de una cultura o grupo social.",
+"Son movimientos de automanipulación del propio cuerpo que se realizan con la intención de controlar emociones, satisfacer necesidades corporales, mantener contactos sociales o aprender actividades instrumentales.",
+"Son movimientos que se muestran unidos al habla e ilustran lo que se está diciendo verbalmente."
+],
+"correct_answer": "Son movimientos conocidos por todos los miembros de una cultura o grupo social.",
+"explanation": "De acuerdo con Ekman y Friesen (1974) en el documento, los emblemas son movimientos conocidos por todos los miembros de una cultura o grupo social; la segunda opción define los adaptadores y la tercera los ilustradores.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 27,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "ut1_q28",
+"type": "single_choice",
+"question": "Son componentes paralingüísticos de la comunicación (señala la respuesta correcta):",
+"options": [
+"El tono y la inflexión, la claridad y la expresión facial.",
+"La velocidad, la claridad y la mirada.",
+"La velocidad, la claridad y el tiempo de habla."
+],
+"correct_answer": "La velocidad, la claridad y el tiempo de habla.",
+"explanation": "El temario incluye la velocidad, la claridad y el tiempo de habla (junto con tono e inflexión y fluidez del habla) entre los componentes paralingüísticos, mientras que la expresión facial y la mirada son elementos de comunicación no verbal.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 28,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "ut1_q29",
+"type": "single_choice",
+"question": "Son mecanismos de defensa de adaptación (señala la respuesta correcta):",
+"options": [
+"Afiliación, anticipación, supresión, proyección y negación.",
+"Altruismo, supresión, afiliación, sentido del humos y anticipación.",
+"Afiliación, anticipación, negación y regresión."
+],
+"correct_answer": "Altruismo, supresión, afiliación, sentido del humos y anticipación.",
+"explanation": "Altruismo, supresión, afiliación, sentido del humor y anticipación son los cinco mecanismos de defensa de adaptación descritos en el temario; proyección, negación y regresión pertenecen a los mecanismos de evitación.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 29,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "ut1_q30",
+"type": "single_choice",
+"question": "Son mecanismos de defensa de evitación (señala la respuesta correcta):",
+"options": [
+"Negación, proyección, racionalización y regresión.",
+"Altruismo, afiliación, racionalización y negación.",
+"Regresión, proyección, negación y supresión."
+],
+"correct_answer": "Negación, proyección, racionalización y regresión.",
+"explanation": "Según el temario, la negación, la proyección, la racionalización y la regresión son los mecanismos de defensa de evitación o negación habituales.",
+"meta": {
+"tema": "UD1. Habilidades sociales y comunicación",
+"original_question_number": 30,
+"correct_letter": "A"
+},
+"correct_index": 0
+}
+  ]
+}
